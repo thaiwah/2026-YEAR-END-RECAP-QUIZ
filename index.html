@@ -1,0 +1,137 @@
+<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 Year-End Recap Quiz | Thai Wah</title>
+<link href="https://fonts.googleapis.com/css2?family=Bungee&family=Prompt:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--b:#1f3bff;--p:#ff2e93;--y:#ffe600;--c:#19d3ff;--v:#8a2be2;--k:#14123a}
+*{box-sizing:border-box}html,body{margin:0}body{font-family:Prompt,sans-serif;color:var(--k);background:#2a3cff;overflow-x:hidden}
+.scr{display:none;min-height:100vh;padding:20px;animation:in .35s ease}.scr.on{display:block}@keyframes in{from{opacity:0;transform:translateY(16px)}}
+h1,h2,.bg{font-family:Bungee,Prompt,sans-serif;line-height:1.05}
+.hero{background:url(img/hero.png) left top/cover no-repeat,var(--b);align-items:center;justify-content:flex-end;padding:20px 5vw}
+.scr.hero.on{display:flex}.pass{background:var(--y);border:4px dashed var(--k);border-radius:22px;padding:22px;width:min(440px,100%);box-shadow:8px 8px 0 var(--k)}
+.pass h2{margin:0 0 4px;font-size:30px}label{display:block;font-weight:600;margin:12px 0 4px}
+input[type=text],input[type=tel]{width:100%;padding:13px;border:2px solid var(--b);border-radius:10px;font:inherit;font-size:17px}
+.btn{display:block;width:100%;margin-top:16px;padding:15px;border:3px solid var(--k);border-radius:14px;background:var(--p);color:#fff;font:800 18px Prompt;cursor:pointer;box-shadow:0 5px 0 var(--k);transition:.12s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--k)}.btn.off{opacity:.45}.btn.y{background:var(--y);color:var(--k)}.btn.g{background:#fff;color:var(--k)}
+.err{color:#c4002f;font-weight:600;min-height:22px;margin-top:8px}
+.card{background:#fff;border:4px solid var(--k);border-radius:24px;padding:24px;max-width:760px;margin:20px auto;box-shadow:8px 8px 0 var(--k)}
+.tag{display:inline-block;background:var(--b);color:#fff;border-radius:8px;padding:4px 12px;font-weight:800;font-size:14px}
+.bar{height:14px;background:#dfe3ff;border-radius:9px;overflow:hidden;margin:10px 0}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--p),var(--y),var(--c));transition:width .5s}
+.opt{display:flex;gap:12px;align-items:center;width:100%;text-align:left;margin:10px 0;padding:14px;border:3px solid var(--k);border-radius:14px;font:600 17px Prompt;cursor:pointer;transition:.12s;background:#e8f0ff}
+.opt:nth-child(2){background:#ffe9f4}.opt:nth-child(3){background:#fff8c2}.opt:nth-child(4){background:#e0fbff}
+.opt b{background:var(--k);color:#fff;border-radius:50%;min-width:34px;height:34px;display:grid;place-items:center}.opt:hover{transform:translateX(5px)}
+.opt.sel{background:var(--v)!important;color:#fff;transform:scale(1.02);box-shadow:0 0 0 4px var(--y)}.opt.sel b{background:var(--y);color:var(--k)}
+.qimg{width:100%;border-radius:14px;border:3px solid var(--k);margin-bottom:14px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;text-align:center;margin:14px 0}.stats div{background:var(--y);border:3px solid var(--k);border-radius:12px;padding:10px 4px;font-weight:800;font-size:13px}.stats b{display:block;font:24px Bungee}
+.big{font:clamp(80px,22vw,150px) Bungee;color:var(--p);text-shadow:5px 5px 0 var(--k);text-align:center}
+.center{text-align:center}.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--k);color:#fff;padding:12px 20px;border-radius:12px;z-index:9;display:none}
+.cf{position:fixed;top:-20px;width:10px;height:16px;z-index:8;animation:fall linear forwards}@keyframes fall{to{top:105vh;transform:rotate(720deg)}}
+.row{display:flex;gap:10px}.row .btn{flex:1}.ld{position:fixed;inset:0;background:#14123acc;color:#fff;display:none;place-items:center;font:28px Bungee;z-index:10}
+@media(max-width:800px){.hero{background-size:100% auto;background-position:top;padding-top:45vw;align-items:flex-start;justify-content:center}.stats{grid-template-columns:repeat(2,1fr)}}
+</style></head><body>
+<section id="reg" class="scr hero on"><form class="pass" id="f">
+<h2 class="bg">★ PLAYER PASS</h2><b>JOIN THE YEAR-END RECAP PARTY</b>
+<label>Employee ID <small>(รหัสพนักงาน 8 หลัก)</small></label><input id="emp" type="tel" inputmode="numeric" maxlength="8" autocomplete="off">
+<label>Full Name <small>(ชื่อ-นามสกุล)</small></label><input id="nm" type="text" autocomplete="name">
+<div class="err" id="rerr"></div><button class="btn">LET'S PLAY! →</button></form></section>
+
+<section id="intro" class="scr"><div class="card center"><h1 style="color:var(--b);font-size:clamp(30px,7vw,52px);margin:0">READY TO REWIND 2026?</h1>
+<p>มาดูกันว่าคุณจำเรื่องราวของไทยวาในปีนี้ได้มากแค่ไหน!</p>
+<div class="stats"><div><b>15</b>Questions</div><div><b>2</b>Rounds</div><div><b>15</b>Points</div><div><b>4</b>Choices</div></div>
+<p style="text-align:left"><span class="tag">ROUND 1</span> COMMUNICATION &amp; ENGAGEMENT — 10 ข้อ<br><span class="tag" style="background:var(--p)">ROUND 2</span> ACTIVITY LOVER — 5 ข้อ</p>
+
+<button class="btn y" onclick="startQuiz()">START THE QUIZ!</button></div></section>
+
+<section id="quiz" class="scr"><div class="card"><span class="tag" id="qr"></span> <b id="qn" style="float:right"></b><div class="bar"><i id="qb"></i></div>
+<div id="qbody"></div><button class="btn" id="nx" onclick="next()">NEXT QUESTION →</button></div></section>
+
+<section id="trans" class="scr" style="background:linear-gradient(135deg,var(--p),#ff9a1f)"><div class="card center"><h1 style="font-size:clamp(34px,8vw,60px);color:var(--p)">ROUND 1 COMPLETE!</h1><p>พักหายใจแป๊บ แล้วไปต่อกันในรอบสุดท้าย!</p><button class="btn y" onclick="round2()">NEXT ROUND! →</button></div></section>
+
+<section id="res" class="scr" style="background:linear-gradient(160deg,var(--v),var(--b))"><div class="card center"><div style="font-size:60px">🏆</div><h1 style="margin:0">YOUR RESULT IS IN!</h1><b id="rname"></b>
+<div class="big"><span id="rscore">0</span><span style="font-size:.45em;color:var(--b)">/15</span></div>
+<h2 id="rlv" style="font-size:clamp(28px,6vw,44px);margin:0"></h2><p id="rmsg" style="font-weight:600"></p>
+<div class="stats" style="grid-template-columns:repeat(2,1fr)"><div><b id="rc">0</b>ตอบถูก</div><div><b id="rw">0</b>ตอบผิด</div></div>
+<button class="btn y" onclick="saveCard()">💾 บันทึกผลคะแนน</button><img id="cardimg" alt="การ์ดผลคะแนน" style="display:none;width:100%;margin-top:12px;border:3px solid var(--k);border-radius:14px"><p><small>บันทึกภาพผลคะแนน แล้วนำไปคอมเมนต์ใต้โพสต์กิจกรรมใน Viva Engage ได้เลย (มือถือ: แตะค้างที่ภาพเพื่อบันทึก)</small></p><button class="btn" onclick="show('ty');confetti(40)">FINISH →</button></div></section>
+
+<section id="sv" class="scr" style="background:#fff7d6"><div class="card"><h1 style="color:var(--b);margin:0">YOUR VOICE MATTERS!</h1>
+<p>ช่วยแชร์ความคิดเห็นของคุณ เพื่อให้เราพัฒนาการสื่อสารและกิจกรรมของไทยวาให้ดียิ่งขึ้นในปีหน้า<br><small>แบบประเมินนี้ไม่มีผลต่อคะแนน Quiz</small></p><div style="background:#fff0b3;border:3px solid var(--k);border-radius:12px;padding:10px;font-weight:600;margin-bottom:10px">🎉 ทำ Quiz ครบแล้ว! ตอบแบบประเมินให้ครบทุกข้อ แล้วมาดูคะแนนกันเลย (ระบบจะบันทึกผล Quiz ก็ต่อเมื่อส่งแบบประเมินเสร็จ · ที่ตอบไปแล้วเซฟไว้ให้ กลับมาทำต่อได้)</div>
+<b id="sn"></b><div class="bar"><i id="sb"></i></div><div id="sbody"></div><div class="err" id="serr"></div>
+<div class="row"><button class="btn g" onclick="sprev()">← PREVIOUS</button><button class="btn" id="snx" onclick="snext()">NEXT →</button></div></div></section>
+
+<section id="ty" class="scr" style="background:linear-gradient(160deg,var(--c),var(--v))"><div class="card center"><h1 style="font-size:clamp(32px,8vw,56px);color:var(--p)">THANK YOU FOR PLAYING!</h1><p>ขอบคุณที่ร่วมย้อนดูเรื่องราวและกิจกรรมตลอดปี 2026 ไปด้วยกัน<br>ทุกความคิดเห็นของคุณมีส่วนช่วยให้เราพัฒนาการสื่อสารและกิจกรรมให้ดียิ่งขึ้น</p><h2 style="color:var(--b)">SEE YOU IN 2027! ✨</h2><button class="btn y" onclick="home()">BACK TO HOME</button></div></section>
+<button id="mu" aria-label="เปิด/ปิดเสียง" onclick="MU.toggle()" style="position:fixed;top:12px;right:12px;z-index:9;width:46px;height:46px;border-radius:50%;border:3px solid #14123a;background:#ffe600;font-size:22px;cursor:pointer">🔊</button><div class="toast" id="toast"></div><div class="ld" id="ld">LOADING…</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script><script src="survey.js"></script>
+<script>
+const sb=supabase.createClient(CFG.url,CFG.key),$=s=>document.querySelector(s),CO=['#ff2e93','#ffe600','#19d3ff','#8a2be2','#ff9a1f','#fff'];
+const LS={getItem:k=>{try{return localStorage.getItem(k)}catch(e){}},setItem:(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}},removeItem:k=>{try{localStorage.removeItem(k)}catch(e){}}};
+const MU=(()=>{let ctx,mg,nb,step=0,nt=0,muted=LS.getItem('tw_mute')=='1';const sd=60/156/4,F=n=>440*Math.pow(2,(n-69)/12),CH=[[60,64,67],[67,71,74],[69,72,76],[65,69,72]],BS=[36,43,33,41],LD=[0,-1,1,-1,2,-1,1,-1,0,-1,2,-1,1,2,1,0];
+const ic=()=>{const b=document.getElementById('mu');if(b)b.textContent=muted?'🔇':'🔊'};
+function tone(t,n,d,ty,v){const o=ctx.createOscillator(),g=ctx.createGain();o.type=ty;o.frequency.value=F(n);g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g);g.connect(mg);o.start(t);o.stop(t+d+.02)}
+function kick(t){const o=ctx.createOscillator(),g=ctx.createGain();o.frequency.setValueAtTime(160,t);o.frequency.exponentialRampToValueAtTime(40,t+.12);g.gain.setValueAtTime(.9,t);g.gain.exponentialRampToValueAtTime(.001,t+.16);o.connect(g);g.connect(mg);o.start(t);o.stop(t+.18)}
+function nz(t,d,v,f){const s=ctx.createBufferSource(),fl=ctx.createBiquadFilter(),g=ctx.createGain();s.buffer=nb;fl.type='highpass';fl.frequency.value=f;g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+d);s.connect(fl);fl.connect(g);g.connect(mg);s.start(t);s.stop(t+d)}
+function sched(){while(nt<ctx.currentTime+.2){const s=step%16,b=Math.floor(step/16)%4,c=CH[b];
+ if(s%4==0)kick(nt);if(s==4||s==12)nz(nt,.12,.35,1500);if(s%2==0)nz(nt,.04,s%4==2?.22:.1,7000);
+ if(s%2==0)tone(nt,BS[b]+(s%8==6?12:0),sd*1.8,'triangle',.55);
+ tone(nt,c[[0,1,2,1][s%4]]+12,sd*.9,'square',.06);if(LD[s]>=0)tone(nt,c[LD[s]]+24,sd*1.6,'square',.07);step++;nt+=sd}}
+return{start(){if(ctx){if(ctx.state=='suspended')ctx.resume();return}try{ctx=new(window.AudioContext||window.webkitAudioContext)()}catch(e){return}
+ mg=ctx.createGain();mg.gain.value=muted?0:.32;mg.connect(ctx.destination);nb=ctx.createBuffer(1,ctx.sampleRate*.3,ctx.sampleRate);const d=nb.getChannelData(0);for(let k=0;k<d.length;k++)d[k]=Math.random()*2-1;nt=ctx.currentTime+.05;setInterval(sched,40);ic()},
+ toggle(){muted=!muted;LS.setItem('tw_mute',muted?'1':'0');if(!ctx)this.start();else if(ctx.state=='suspended')ctx.resume();if(mg)mg.gain.value=muted?0:.32;ic()},
+ vis(){if(ctx)document.hidden?ctx.suspend():(muted||ctx.resume())},
+ sfx(k){if(!ctx||muted)return;const t=ctx.currentTime;({pick:()=>tone(t,88,.09,'square',.12),next:()=>{tone(t,76,.07,'square',.12);tone(t+.07,83,.09,'square',.12)},win:()=>[72,76,79,84,88,91].forEach((n,j)=>tone(t+j*.09,n,.25,'square',.1))})[k]?.()}}})();
+document.addEventListener('pointerdown',()=>MU.start(),{once:true});document.addEventListener('visibilitychange',()=>MU.vis());
+async function saveCard(){try{await document.fonts.load('100px Bungee')}catch(e){}
+ const c=document.createElement('canvas');c.width=c.height=1080;const x=c.getContext('2d'),g=x.createLinearGradient(0,0,1080,1080);g.addColorStop(0,'#8a2be2');g.addColorStop(1,'#1f3bff');x.fillStyle=g;x.fillRect(0,0,1080,1080);
+ x.fillStyle='#fff';x.strokeStyle='#14123a';x.lineWidth=10;x.beginPath();x.roundRect?x.roundRect(60,60,960,960,48):x.rect(60,60,960,960);x.fill();x.stroke();x.textAlign='center';
+ const L=S.score>=13?['ENGAGEMENT MASTER!','#ff2e93']:S.score>=10?['COMMUNICATION PRO!','#1f3bff']:S.score>=7?['ACTIVITY LOVER!','#8a2be2']:['SEE YOU NEXT YEAR!','#ff7a00'];
+ x.fillStyle='#14123a';x.font='64px Bungee,Prompt,sans-serif';x.fillText('2026 YEAR-END',540,190);x.fillText('RECAP QUIZ',540,265);
+ x.font='700 44px Prompt,sans-serif';x.fillText(S.name,540,360);x.font='36px Prompt,sans-serif';x.fillText('รหัสพนักงาน '+S.emp,540,415);
+ x.fillStyle='#ff2e93';x.strokeStyle='#14123a';x.lineWidth=14;x.font='330px Bungee,Prompt,sans-serif';x.strokeText(S.score+'/15',540,720);x.fillText(S.score+'/15',540,720);
+ x.fillStyle=L[1];x.font='70px Bungee,Prompt,sans-serif';x.fillText(L[0],540,850);x.fillStyle='#14123a';x.font='34px Prompt,sans-serif';x.fillText("THAI WAH · LET'S PLAY & REWIND 2026!",540,950);
+ const u=c.toDataURL('image/png'),im=document.getElementById('cardimg');im.src=u;im.style.display='block';const a=document.createElement('a');a.href=u;a.download='my-quiz-result.png';a.click()}
+
+let A,S,i=0,sel=null,busy=false,si=0,sa=[],lock=0;
+const show=id=>{document.querySelectorAll('.scr').forEach(e=>e.classList.toggle('on',e.id===id));scrollTo(0,0)};
+const toast=m=>{const t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(t._t);t._t=setTimeout(()=>t.style.display='none',2600)};
+async function rpc(fn,a){$('#ld').style.display='grid';try{const{data,error}=await sb.rpc(fn,a);if(error)throw error;return data}finally{$('#ld').style.display='none'}}
+function confetti(n=90){for(let k=0;k<n;k++){const d=document.createElement('i');d.className='cf';d.style.cssText=`left:${Math.random()*100}vw;background:${CO[k%6]};animation-duration:${2+Math.random()*2.5}s;animation-delay:${Math.random()}s`;document.body.append(d);setTimeout(()=>d.remove(),6000)}}
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+$('#f').onsubmit=async e=>{e.preventDefault();const emp=$('#emp').value.trim(),nm=$('#nm').value.trim(),er=$('#rerr');er.textContent='';
+ if(!/^\d{8}$/.test(emp))return er.textContent='รหัสพนักงานต้องเป็นตัวเลข 8 หลักเท่านั้นนะ';
+ if(nm.length<2)return er.textContent='กรุณากรอกชื่อ-นามสกุลด้วยนะ';
+ try{A=await rpc('start_attempt',{p_emp:emp,p_name:nm});LS.setItem('tw_attempt',A);await load()}catch(x){er.textContent=x.message||'เชื่อมต่อไม่สำเร็จ ลองใหม่อีกครั้ง'}};
+async function load(){S=await rpc('get_state',{p:A});
+ if(S.status==='completed'){S.survey==='done'?showResult(false):startSurvey();return}
+ i=S.answered.length;i?(i>=10&&i<15&&false,showQ()):show('intro')}
+function startQuiz(){i=0;showQ()}
+function showQ(){const q=S.questions[i],r1=S.questions.filter(x=>x.round==1).length;sel=null;show('quiz');
+ $('#qr').textContent=q.round==1?'ROUND 1 · COMMUNICATION & ENGAGEMENT':'ROUND 2 · ACTIVITY LOVER';$('#qn').textContent=`Question ${i+1} / 15`;$('#qb').style.width=(i/15*100)+'%';
+ const b=$('#qbody');b.replaceChildren();if(q.image){const im=el('img','qimg');im.src=q.image;im.alt='ภาพประกอบคำถาม';b.append(im)}
+ b.append(Object.assign(el('h2','',q.text),{style:'font-family:Prompt;font-size:22px;margin:6px 0 12px'}));
+ q.options.forEach((o,k)=>{const x=el('button','opt');x.type='button';x.append(el('b','','ABCD'[k]),el('span','',o.text));x.onclick=()=>{MU.sfx('pick');sel=o.id;b.querySelectorAll('.opt').forEach(y=>y.classList.toggle('sel',y===x));$('#nx').classList.remove('off')};b.append(x)});
+ $('#nx').textContent=i==14?'SUBMIT ✓':'NEXT QUESTION →';$('#nx').classList.add('off')}
+async function next(){if(busy)return;if(!sel)return toast('เลือกคำตอบก่อนนะ แล้วค่อยกด Next');busy=true;MU.sfx('next');
+ try{await rpc('save_answer',{p:A,q:S.questions[i].id,o:sel});
+  if(i==14){await rpc('finish_attempt',{p:A});S.status='completed';S.survey='pending';startSurvey()}
+  else{i++;S.questions[i].round==2&&S.questions[i-1].round==1?(MU.sfx('win'),show('trans')):showQ()}}
+ catch(x){toast('บันทึกไม่สำเร็จ: '+(x.message||'ลองใหม่อีกครั้ง'))}finally{busy=false}}
+const round2=()=>showQ();
+function showResult(fx){const s=S.score,L=s>=13?['ENGAGEMENT MASTER!','คุณคือตัวจริงสายเอนเกจแห่งปี!','var(--p)']:s>=10?['COMMUNICATION PRO!','ติดตามข่าวสารได้เยี่ยม!','var(--b)']:s>=7?['ACTIVITY LOVER!','สายกิจกรรมตัวจริง!','var(--v)']:['SEE YOU NEXT YEAR!','ปีหน้ามาร่วมสนุกกันอีกนะ!','#ff7a00'];
+ show('res');MU.sfx('win');$('#rname').textContent=`${S.name} · ${S.emp}`;$('#rlv').textContent=L[0];$('#rlv').style.color=L[2];$('#rmsg').textContent=L[1];$('#rc').textContent=S.correct;$('#rw').textContent=S.wrong;
+ let n=0;const t=setInterval(()=>{$('#rscore').textContent=n;if(n++>=s)clearInterval(t)},90);if(s>=7||fx)confetti()}
+async function startSurvey(){si=0;sa=SURVEY.map(()=>({sel:[],other:''}));try{const d=await sb.rpc('get_draft',{p:A});if(d.data&&d.data.a){sa=d.data.a;si=Math.min(d.data.si||0,9)}}catch(e){}showS()}
+function showS(){const q=SURVEY[si],a=sa[si];show('sv');$('#sn').textContent=`${si+1} / 10`;$('#sb').style.width=((si+1)/10*100)+'%';$('#serr').textContent='';
+ const b=$('#sbody');b.replaceChildren(el('h3','',`${si+1}. ${q.q}`),el('small','',q.max==1?'เลือก 1 คำตอบ':`เลือกได้ไม่เกิน ${q.max} คำตอบ`));
+ const oth=el('input');oth.type='text';oth.placeholder='โปรดระบุ';oth.maxLength=300;oth.value=a.other;oth.style.cssText='margin:6px 0;display:'+(a.sel.some(x=>x.startsWith('อื่น'))?'block':'none');oth.oninput=()=>a.other=oth.value;
+ q.o.forEach(t=>{const x=el('button','opt'),on=()=>a.sel.includes(t);x.type='button';x.classList.toggle('sel',on());x.append(el('b','',on()?'✓':''),el('span','',t));
+  x.onclick=()=>{if(lock)return;if(q.max==1)a.sel=[t];else if(on())a.sel=a.sel.filter(y=>y!==t);else if(a.sel.length>=q.max)return toast(`เลือกได้ไม่เกิน ${q.max} ข้อ`);else a.sel.push(t);MU.sfx('pick');showS();if(q.max==1&&!t.startsWith('อื่น')&&si<9){lock=1;setTimeout(()=>{lock=0;adv()},300)}};b.append(x)});
+ b.append(oth);$('#snx').textContent=si==9?'SUBMIT MY FEEDBACK':'NEXT →'}
+function adv(){si++;sb.rpc('save_survey_draft',{p:A,ans:{a:sa,si}}).then(()=>{});MU.sfx('next');showS()}
+const sprev=()=>si?(si--,showS()):0;
+async function snext(){const a=sa[si];if(!a.sel.length)return $('#serr').textContent='กรุณาเลือกคำตอบก่อนนะ';
+ if(a.sel.some(x=>x.startsWith('อื่น'))&&!a.other.trim())return $('#serr').textContent='กรุณาระบุรายละเอียดในช่อง "อื่น ๆ"';
+ if(si<9)return adv();
+ try{await rpc('save_survey',{p:A,ans:sa.map(x=>({sel:x.sel,other:x.sel.some(y=>y.startsWith('อื่น'))?x.other.trim():''}))});S=await rpc('get_state',{p:A});showResult(true)}catch(x){$('#serr').textContent='ส่งไม่สำเร็จ: '+(x.message||'ลองใหม่อีกครั้ง')}}
+function home(){LS.removeItem('tw_attempt');$('#emp').value=$('#nm').value='';show('reg')}
+(async()=>{const k=LS.getItem('tw_attempt');if(k){A=k;try{await load()}catch(e){LS.removeItem('tw_attempt');show('reg')}}})();
+</script></body></html>
